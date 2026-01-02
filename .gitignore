@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+myenv/
+
+# Model & data
+data/*.pkl
+data/*.joblib
+
+# Collected images
+emotions/
+
+# Songs
+songs/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
